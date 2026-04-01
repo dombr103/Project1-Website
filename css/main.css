@@ -246,7 +246,7 @@ footer {
     height: 600px;
     position: relative;
     background-color: var(--text-muted);
-    background-image: url('/Dombrow-Luke-Project-1\ copy/images/home-hero.jpg');
+    background-image: url('../images/home-hero.jpg');
     background-size: cover;
     filter: grayscale();
     background-position: center;
@@ -394,7 +394,7 @@ footer {
     display: block;
     position: relative;
     background-color: var(--text-muted);
-    background-image: url('/Dombrow-Luke-Project-1\ copy/images/about-hero1.png');
+    background-image: url('../images/about-hero1.png');
     background-size: cover;
     background-position: center;
     overflow: hidden;
